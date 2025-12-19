@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Portfolio</title>
+
+</head>
+<body>
+    <header>
+        <a href='#' class='logo'>Guilherme</a>
+        <nav class='navbar'>
+            <a href='home.html'>Home</a>
+            <a href='about.html'>Serviços</a>
+            <a href='projects.html'>Projects</a>
+            <a href='contact.html'>Contact</a>
+        </nav>
+    </header>
+    <section class="home">
+        <div class='home-img'>
+            <img src="{{ url_for('static', filename='main.jpg') }}" alt="">
+        </div>
+        <div class='home-content'>
+            <h3>Hello, I'm Guilherme</h3>
+            <h1>Web Developer</h1>
+            <p>Welcome to my portfolio website. Here you can find information about my projects and services.</p>
+            <div class="social-media">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/?lang=pt"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/vieirarlq7_/"><i class="fab fa-instagram"></i></a>
+            </div>
+            <a href="#" class="btn">Hire me </a>
+        </div>
+    </section>
+</body>
+</html>

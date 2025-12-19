@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins%3Awght%40100%3B200%3B300%3B400%3B500%3B600&display=swap%27%29%3B');
+
+*{
+    color: white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+
+    
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    overflow-x: hidden;
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    z-index: 100;
+
+}
+
+.logo{
+    font-size: 2.5rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.logo:hover{
+    color: rgb(51, 255, 0);
+    transform: scale(1.1);
+}
+
+nav a{
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-left: 40px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    transition: all 0.3s ease;
+     
+}
+
+nav a:hover,
+nav a.active {
+    color: rgb(81, 255, 0);
+    border-bottom: 2px solid rgb(51, 255, 0);
+}
+
+@media (max-width: 995px){
+    nav{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        background-color: black;
+        border-top: 2px solid rgb(51, 255, 0);
+    }
+    
+    nav a {
+        margin-left: 0;
+        padding: 15px 20px;
+        border-bottom: 1px solid rgb(51, 51, 51);
+    }
+}
+
+.home{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.home .home-content h1{
+    font-size: 6.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-content h3{
+    color: rgb(81, 255, 0);
+}
+
+.home-img{
+    margin-left: 50px;
+    border-radius: 50%;
+}
+
+.social-media{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.social-media a{
+    font-size: 7rem;
+    color: rgb(255, 255, 255);
+    transition: all 0.3s ease;
+}
+
+.social-media a:hover{
+    color: rgb(51, 255, 0);
+    transform: scale(1.2);
+}
